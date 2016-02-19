@@ -8,7 +8,7 @@ This project should/could be used in the following way:
 * Compiling the project using Clang with all MISRA-checking warnings (listed in this wiki) and `-Werror` enabled
 * Running clang-tidy with all our MISRA checkers enabled
 
-With very little effort this can easily be added to your your CI setup.
+With very little effort this can be implemented in your CI setup.
 
 Progress
 ========
