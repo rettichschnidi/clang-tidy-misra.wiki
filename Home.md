@@ -23,5 +23,5 @@ Explanation for the "Supported by" column:
 * clang-tidy-misra: Checker developed by us is able to check this rule
 
 Links:
-* [MISRA C++:2008](Coverage MISRA C++ 2008)
-* [MISRA C:2012](Coverage MISRA C 2012)
+* [MISRA C++:2008](https://github.com/rettichschnidi/clang-tidy-misra/blob/master/doc/cpp2008.md)
+* [MISRA C:2012](https://github.com/rettichschnidi/clang-tidy-misra/blob/master/doc/c2012.md)
